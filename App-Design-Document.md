@@ -22,13 +22,13 @@ Welcome to the DoNotDisturb wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+An app where when you set an alarm, the phone silences itself until the alarm goes off; like Do Not Disturb that comes with Android and Apple phones, but tied to an alarm you set instead of the same time each day.
 
 #### Audience
-[who is this app targeting?]
+Everyone who wants to make sure they get their rest, but doesn't want to worry about forgetting to unmute their phone or take off Airplane Mode.
 
 #### Experience
-[how will your users interact with this app?]
+The app will have an alarm you set, and when the alarm goes off, the phone umutes itself.
 
 [Back to top ^](#)
 
