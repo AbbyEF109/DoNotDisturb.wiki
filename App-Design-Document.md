@@ -37,21 +37,22 @@ As a normal user, I want the phone to unmute itself when my alarms goes off, so 
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Save Alarm screen, Alarm Set/Running screen, Phone Unlocked/Alarm going off popup
 
 #### External services
-* [list which APIs or external services will your app use?]
+* None that I know of
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Title bar with icon for all pages, Text views, Image views
+
 * View Controllers
-  * [list all view controllers you will need]
+  * I believe just one
 * Other Classes
-  * [list any other classes you will need]
+  * alarmTime, with bool alarmSet, and an alarmTone, not sure for the popup
 
 #### Data models
-* [list all Parse data models your app will need]
+* None that I know of
 
 [Back to top ^](#)
 
