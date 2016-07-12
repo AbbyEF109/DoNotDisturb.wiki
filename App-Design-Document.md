@@ -28,7 +28,7 @@ An app where when you set an alarm, the phone silences itself until the alarm go
 Everyone who wants to make sure they get their rest, but doesn't want to worry about forgetting to unmute their phone or take off Airplane Mode.
 
 #### Experience
-The app will have an alarm you set, and when the alarm goes off, the phone umutes itself.
+As a normal user, I want the phone to unmute itself when my alarms goes off, so I don't have to worry about forgetting to unmute my phone or take it off Airplane Mode. It's similar to the Do Not Disturb that comes on iPhones and Android devices, but tied to an alarm the user sets instead of at the same time every day.
 
 [Back to top ^](#)
 
