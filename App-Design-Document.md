@@ -22,13 +22,13 @@ Welcome to the DoNotDisturb wiki!
 ### App Design
 
 #### Objective
-An app where when you set an alarm, the phone silences itself until the alarm goes off; like Do Not Disturb that comes with Android and Apple phones, but tied to an alarm you set instead of the same time each day.
+An app where when you set an alarm, the phone silences itself until the alarm goes off; like Do Not Disturb that comes with Android and Apple phones, but tied to a single alarm you set once when you need it instead of the same time each day. Also means no worries about having to change your phone's Do Not Disturb settings, or worry about changing them back.
 
 #### Audience
 Everyone who wants to make sure they get their rest, but doesn't want to worry about forgetting to unmute their phone or take off Airplane Mode.
 
 #### Experience
-As a normal user, I want the phone to unmute itself when my alarms goes off, so I don't have to worry about forgetting to unmute my phone or take it off Airplane Mode. It's similar to the Do Not Disturb that comes on iPhones and Android devices, but tied to an alarm the user sets instead of at the same time every day.
+As a normal user, I want the phone to unmute itself when my alarms goes off, so I don't have to worry about forgetting to unmute my phone or take it off Airplane Mode. It's similar to and is meant to coexist with the Do Not Disturb that comes on iPhones and Android devices, tied to a single non-repeating alarm that the user sets instead of at the same time every day.
 
 [Back to top ^](#)
 
