@@ -40,19 +40,19 @@ As a normal user, I want the phone to unmute itself when my alarms goes off, so 
 * Save Alarm screen, Alarm Set/Running screen, Phone Unlocked/Alarm going off popup, About/Credits
 
 #### External services
-* None that I know of
+* None
 
 #### Views, View Controllers, and other Classes
 * Views
-  * Title bar with icon for all pages, Text views, Image views
+  * Title bar with icon for all pages, Text views, Image views, connected to one ViewController
 
 * View Controllers
-  * I believe just one
+  * One
 * Other Classes
   * alarmTime, with bool alarmSet, and an alarmTone, not sure for the popup; import AVSystemController, AudioToolbox
 
 #### Data models
-* None that I know of
+Realm
 
 [Back to top ^](#)
 
