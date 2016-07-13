@@ -49,7 +49,7 @@ As a normal user, I want the phone to unmute itself when my alarms goes off, so 
 * View Controllers
   * I believe just one
 * Other Classes
-  * alarmTime, with bool alarmSet, and an alarmTone, not sure for the popup
+  * alarmTime, with bool alarmSet, and an alarmTone, not sure for the popup; import AVSystemController, AudioToolbox
 
 #### Data models
 * None that I know of
@@ -62,7 +62,7 @@ As a normal user, I want the phone to unmute itself when my alarms goes off, so 
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your app_
+_planning your app_
 * [goals for the week]
 
 #### Week 2
