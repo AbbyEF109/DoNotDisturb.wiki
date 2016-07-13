@@ -37,7 +37,7 @@ As a normal user, I want the phone to unmute itself when my alarms goes off, so 
 ### Technical
 
 #### Screens
-* Save Alarm screen, Alarm Set/Running screen, Phone Unlocked/Alarm going off popup
+* Save Alarm screen, Alarm Set/Running screen, Phone Unlocked/Alarm going off popup, About/Credits
 
 #### External services
 * None that I know of
