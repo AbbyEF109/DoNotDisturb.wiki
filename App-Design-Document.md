@@ -49,7 +49,7 @@ As a normal user, I want the phone to unmute itself when my alarms goes off, so 
 * View Controllers
   * One
 * Other Classes
-  * Alarm Realm Object, type Boolean, with property alarmTime, alarmSet, and an alarmTone; not sure for the popup; import AVSystemController, AudioToolbox, RealmSwift
+  * Alarm Realm Object, type Boolean, with property alarmTime, alarmSet, and an alarmTone; not sure for the popup; import AVSystemController, AudioToolbox, RealmSwift, UILocalNotification
 
 #### Data models
  * Realm
